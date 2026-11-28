@@ -7,7 +7,9 @@ int main()
 
     cin >> a >> b;
 
-    cout << a + b << endl;
+    cout << "Sum: " << a + b << endl;
+
+    cout << "Difference: " << a - b << endl;
 
     return 0;
 }
